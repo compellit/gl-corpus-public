@@ -1484,7 +1484,7 @@
               <l met="2 4 7" enjamb="4" cert="0.9613" rhyme="fw">Por greñas rayos solares,</l>
               <l met="2 3 7" enjamb="5" cert="0.9981" rhyme="fv" metRg="2 7">¡Por risa... un amañecer!</l>
             </lg>
-            <div type="poem-section" subtype="subpoem">
+            <div type="poem-section">
               <lg type="octavilla" cert="0.5791">
                 <l met="1 3 7" enjamb="2" cert="0.6699" rhyme="-">Vendo tanta maravilla</l>
                 <l met="2 5 7" enjamb="3" cert="0.9952" rhyme="fx">Metida en tan curto espacio,</l>
@@ -1832,7 +1832,7 @@
               <l met="2 5 7" enjamb="4" cert="0.7663" rhyme="-">De darvos a mesma órde</l>
               <l met="3 7" enjamb="5" cert="0.9979" rhyme="if">O pregoeiro se encarga.»</l>
             </lg>
-            <div type="poem-section" subtype="subpoem">
+            <div type="poem-section">
               <lg type="romancillo" cert="0.7511">
                 <l met="4 7" enjamb="4" cert="0.9982" rhyme="-">Cando da igrexa saíron</l>
                 <l met="1 3 5 7" enjamb="4" cert="0.9983" rhyme="if">Cantos dentro d'éla estaban,</l>
@@ -1990,7 +1990,7 @@
                 <l met="2 4 7" enjamb="5" cert="0.9983" rhyme="ip">—¡Martiño... a Virxe m'o manda!</l>
               </lg>
             </div>
-            <div type="poem-section" subtype="subpoem">
+            <div type="poem-section">
               <head>VIII</head>
               <lg type="romancillo" cert="0.7511">
                 <l met="1 3 7" enjamb="3" cert="0.9978" rhyme="-">N'esto Rosa arretiróuse</l>
@@ -2031,7 +2031,7 @@
                 <l met="1 4 7" enjamb="5" cert="0.998" rhyme="iv">—Car'onde queiras, Martiño.</l>
               </lg>
             </div>
-            <div type="poem-section" subtype="subpoem">
+            <div type="poem-section">
               <head>IX</head>
               <lg type="romancillo" cert="0.7511">
                 <l met="4 5 7" enjamb="3" cert="0.9941" rhyme="iw" metRg="4 7">Pol-a mañá d'o outro dia,</l>
