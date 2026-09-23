@@ -129,12 +129,14 @@
     <body>
       <div type="poem">
         <head>‘O LEUTOR.</head>
-        <lg type="romance_arte_maior" cert="0.7859">
-          <l met="4 6 7 10" enjamb="2" cert="0.9951" rhyme="-" metRg="4 6 10">¿A onde irán morrer estes versiños</l>
-          <l met="1 4 7 10" enjamb="4" cert="0.9965" rhyme="A" metRg="1 4 10">fillos d‘ as miñas internas tristezas,</l>
-          <l met="3 6 10" enjamb="3" cert="0.992" rhyme="-">concebidos en noites de vixilia</l>
-          <l met="2 4 6" enjamb="5" cert="0.9983" rhyme="a">por unha musa enferma?</l>
-        </lg>
+        <div type="poem-section">
+          <lg type="romance_arte_maior" cert="0.7859">
+            <l met="4 6 7 10" enjamb="2" cert="0.9951" rhyme="-" metRg="4 6 10">¿A onde irán morrer estes versiños</l>
+            <l met="1 4 7 10" enjamb="4" cert="0.9965" rhyme="A" metRg="1 4 10">fillos d‘ as miñas internas tristezas,</l>
+            <l met="3 6 10" enjamb="3" cert="0.992" rhyme="-">concebidos en noites de vixilia</l>
+            <l met="2 4 6" enjamb="5" cert="0.9983" rhyme="a">por unha musa enferma?</l>
+          </lg>
+        </div>  
         <div type="poem-section">
           <lg type="estrofa_francisco_de_la_torre" cert="0.7">
             <l met="4 6 10" enjamb="3" cert="0.9953" rhyme="B">Aventureiros, loucos soñadores,</l>
@@ -372,7 +374,7 @@
           <l met="2 4 7" enjamb="5" cert="0.9969" rhyme="c">os pés que levas descalzos?</l>
         </lg>
         <lg type="romance" cert="0.9349">
-          <l met="1 3 8" enjamb="4" cert="0.9838" rhyme="a">S‘ é que vas pr‘ a Compostela</l>
+          <l met="1 3 8" enjamb="4" cert="0.9838" rhyme="A">S‘ é que vas pr‘ a Compostela</l>
           <l met="2 4 7" enjamb="4" cert="0.7264" rhyme="d">a ver o Apóstele Santo</l>
           <l met="3 4 5 7" enjamb="2" cert="0.9844" rhyme="-" metRg="3 5 7">pra cumprir un voto feito</l>
           <l met="2 5 7" enjamb="4" cert="0.9982" rhyme="d">d‘ algún beneficio en pago,</l>
@@ -2633,7 +2635,7 @@
           </epigraph>
           <lg type="romance" cert="0.9405">
             <l met="1 4 7" enjamb="3" cert="0.9984" rhyme="a">Preto d‘ a ponto d‘ Ourense</l>
-            <l met="2 5 8" enjamb="2" cert="0.8431" rhyme="c">está San Amaro d‘ Oira,</l>
+            <l met="2 5 8" enjamb="2" cert="0.8431" rhyme="C">está San Amaro d‘ Oira,</l>
             <l met="2 4 5 7" enjamb="2" cert="0.9951" rhyme="b" metRg="2 4 7">lagar que ten unha ermida</l>
             <l met="1 3 5 7" enjamb="3" cert="0.9945" rhyme="c">branca, y-unhas brancas chouzas,</l>
             <l met="2 5 7" enjamb="3" cert="0.6522" rhyme="-">a veira d‘ o craro Miño</l>
@@ -2641,13 +2643,13 @@
             <l met="1 3 6 7" enjamb="4" cert="0.996" rhyme="-" metRg="1 3 7">Un devoto como hay moitos</l>
             <l met="2 6 7" enjamb="4" cert="0.9921" rhyme="c" metRg="2 7">que rezan si lles ten conta,</l>
             <l met="2 4 7" enjamb="4" cert="0.9967" rhyme="-">ô seu señor San Amaro</l>
-            <l met="1 3 5 8" enjamb="4" cert="0.9684" rhyme="c">que hay n-aquela ermida d‘Oira,</l>
+            <l met="1 3 5 8" enjamb="4" cert="0.9684" rhyme="C">que hay n-aquela ermida d‘Oira,</l>
             <l met="2 4 7" enjamb="4" cert="0.4922" rhyme="-">falóulle d‘ esta maneira,</l>
             <l met="2 3 5 7" enjamb="5" cert="0.9978" rhyme="c" metRg="2 5 7">según dicen vellas crónicas.</l>
           </lg>
           <lg type="stanza">
             <lg type="romance" cert="0.9405">
-              <l met="2 5 8" enjamb="5" cert="0.9465" rhyme="d">Señor San Amaro d‘ Oira,</l>
+              <l met="2 5 8" enjamb="5" cert="0.9465" rhyme="D">Señor San Amaro d‘ Oira,</l>
               <l met="3 5 7" enjamb="4" cert="0.9982" rhyme="e">á axustarche as contas veño,</l>
               <l met="2 4 5 7" enjamb="4" cert="0.9979" rhyme="-" metRg="2 4 7">que non por ti seres santo</l>
               <l met="1 3 7" enjamb="3" cert="0.9969" rhyme="e">y-eu ninguen, como labrego,</l>
@@ -2824,7 +2826,7 @@
             <l met="1 6" enjamb="5" cert="0.9946" rhyme="r">faga por me sostér.</l>
           </lg>
           <lg type="sexta_rima" cert="0.8083">
-            <l met="1 2 4 8" enjamb="3" cert="0.998" rhyme="t" metRg="2 4 8">Rôla viuda son, que pol-o vento</l>
+            <l met="1 2 4 8" enjamb="3" cert="0.998" rhyme="T" metRg="2 4 8">Rôla viuda son, que pol-o vento</l>
             <l met="2 4 6 10" enjamb="4" cert="0.998" rhyme="T">lembrando vai ó croel esquecemento,</l>
             <l met="3 6 10" enjamb="4" cert="0.9966" rhyme="-">y-os salayos que ten n-o corazon,</l>
             <l met="1 4 6 8 10" enjamb="2" cert="0.6403" rhyme="U">alma que vive en pena n-esta vida,</l>

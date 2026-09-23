@@ -642,7 +642,7 @@
             <l met="5 7" enjamb="5" cert="0.9979" rhyme="a">E dos rumorosos pinos.»</l>
           </lg>
         </div>
-        <div type="section">
+        <div type="poem-section">
           <lg type="romance" cert="0.6545">
             <l met="1 4 5 7" enjamb="2" cert="0.7256" rhyme="b" metRg="1 4 7">—Nobre Gundar, fillo d' Ouco,</l>
             <l met="1 4 6 7" enjamb="5" cert="0.9951" rhyme="a" metRg="1 4 7">fillo de Celt, de Rou fillo;</l>
@@ -780,13 +780,13 @@
           <l met="2 3 4 5 7" enjamb="5" cert="0.9982" rhyme="a" metRg="2 4 7">Q' ô teu peito hé menos branca.</l>
           <l met="2 4 7" enjamb="4" cert="0.9935" rhyme="b">Ou nena, á nove que croa,</l>
           <l met="2 4 7" enjamb="3" cert="0.9827" rhyme="-">Aló no mes de Janeiro,</l>
-          <l met="2 5 8" enjamb="5" cert="0.998" rhyme="b">As úces do rio Marzóa.</l>
+          <l met="2 5 8" enjamb="5" cert="0.998" rhyme="B">As úces do rio Marzóa.</l>
         </lg>
         <lg type="seguidilla_real" cert="0.7583">
           <l met="1 4 7" enjamb="5" cert="0.984" rhyme="a">Úces da terra de Xallas,</l>
-          <l met="1 4 8" enjamb="4" cert="0.6404" rhyme="c">Úces, deixádea pasar;</l>
+          <l met="1 4 8" enjamb="4" cert="0.6404" rhyme="C">Úces, deixádea pasar;</l>
           <l met="1 2 3 7" enjamb="4" cert="0.9979" rhyme="d" metRg="1 3 7">Ela he filla de Santiago,</l>
-          <l met="1 3 4 8" enjamb="5" cert="0.998" rhyme="c" metRg="1 4 8">Non'stá afeita á vos tratar.</l>
+          <l met="1 3 4 8" enjamb="5" cert="0.998" rhyme="C" metRg="1 4 8">Non'stá afeita á vos tratar.</l>
         </lg>
         <lg type="haiku" cert="0.5139">
           <l met="1 4 7" enjamb="4" cert="0.9973" rhyme="d">Úces da ponte Aranton,</l>
@@ -831,7 +831,7 @@
           <l met="3 7" enjamb="5" cert="0.7701" rhyme="a">Y volverte la alegria....</l>
         </lg>
         <lg type="stanza">
-          <l rend="em" met="1 3 5 7 8" enjamb="5" cert="0.9771" rhyme="c" metRg="1 3 5 8">(El doctor, aparte y en voz baja).</l>
+          <l rend="em" met="1 3 5 7 8" enjamb="5" cert="0.9771" rhyme="C" metRg="1 3 5 8">(El doctor, aparte y en voz baja).</l>
         </lg>
         <lg type="stanza">
           <l met="3 6 7" enjamb="5" cert="0.9975" rhyme="a" metRg="3 7">—Preguntadla por su tierra.</l>
@@ -1258,7 +1258,7 @@
           <l met="1 2 6" enjamb="3" cert="0.9041" rhyme="-" metRg="2 6">Leis Busto, de Coucieiro:</l>
           <l met="2 7" enjamb="3" cert="0.9274" rhyme="e">Barrentos de Morpeguite;</l>
           <l met="4 6" enjamb="3" cert="0.9747" rhyme="-">De Corcubion os outros,</l>
-          <l met="1 2 4 8" enjamb="5" cert="0.998" rhyme="e" metRg="2 4 8">Non eran fora dos lindes'.</l>
+          <l met="1 2 4 8" enjamb="5" cert="0.998" rhyme="E" metRg="2 4 8">Non eran fora dos lindes'.</l>
           <l met="2 8" enjamb="5" cert="0.9983" rhyme="-">Os outros, ou Bergantiña.</l>
           <l met="1 3 5 7" enjamb="5" cert="0.9981" rhyme="e">Todos tí nacél-os viches.</l>
         </lg>
@@ -1745,7 +1745,7 @@
           <l met="4 6" enjamb="3" cert="0.9893" rhyme="-">Cando da doce <seg rend="em">Suévia</seg>,</l>
           <l met="2 4 7" enjamb="3" cert="0.9478" rhyme="b">Ás doces prayas amigas,</l>
           <l met="3 6 9" enjamb="4" cert="0.9772" rhyme="C">En nobelo gentil ajuntadas,</l>
-          <l met="1 5 8" enjamb="4" cert="0.998" rhyme="c">Chegan as ligeiras pillaras;</l>
+          <l met="1 5 8" enjamb="4" cert="0.998" rhyme="C">Chegan as ligeiras pillaras;</l>
         </lg>
         <lg type="cantar" cert="0.6556">
           <l met="2 5 7" enjamb="4" cert="0.9982" rhyme="-">Entonces dó bardo o espirito,</l>
@@ -2095,7 +2095,7 @@
           <l met="1 3 5 7" enjamb="4" cert="0.9968" rhyme="a">Unha dura frecha audaz,</l>
           <l met="2 5 7" enjamb="4" cert="0.997" rhyme="-">Cravóuse no branco peito,</l>
           <l met="3 4 7" enjamb="4" cert="0.9983" rhyme="a" metRg="3 7">Onde amor soe aniñar;</l>
-          <l met="3 6 8" enjamb="2" cert="0.9879" rhyme="f">E caío cal tenro pino,</l>
+          <l met="3 6 8" enjamb="2" cert="0.9879" rhyme="F">E caío cal tenro pino,</l>
           <l met="2 5 7" enjamb="5" cert="0.9974" rhyme="a">Das uces no escuro val.</l>
         </lg>
         <lg type="romancillo" cert="0.9328">
@@ -2461,7 +2461,7 @@
         <lg type="romance" cert="0.8528">
           <l met="4 7" enjamb="4" cert="0.9984" rhyme="a">Cando te vexo m' acordo,</l>
           <l met="2 3 4 7" enjamb="4" cert="0.9982" rhyme="b" metRg="2 4 7">De quen non podo olvidar;</l>
-          <l rend="em" met="4 8" enjamb="2" cert="0.9957" rhyme="a">Ou figueiredo de Mordomo,</l>
+          <l rend="em" met="4 8" enjamb="2" cert="0.9957" rhyme="A">Ou figueiredo de Mordomo,</l>
           <l rend="em" met="2 7" enjamb="2" cert="0.8721" rhyme="b">De Mórdomo, ou figueiral</l>
           <l met="2 5 7" enjamb="3" cert="0.9871" rhyme="c">A tua garrida sombra,</l>
           <l met="2 4 7" enjamb="4" cert="0.7495" rhyme="b">Aló no medio do vran,</l>

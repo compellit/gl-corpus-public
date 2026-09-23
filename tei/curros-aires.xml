@@ -634,77 +634,79 @@
               </l>
             </lg>
           </epigraph>
-          <lg type="oitava_real" cert="0.5217">
-            <l met="1 4 8 10" enjamb="3" cert="0.9624" rhyme="B">Almas ardentes pr'a chorar nacidas</l>
-            <l met="1 3 6 7 8 10" enjamb="4" cert="0.8782" rhyme="C" metRg="1 3 6 8 10">Unha cencia que Dios non quixo darvos;</l>
-            <l met="3 6 10" enjamb="3" cert="0.9327" rhyme="B">Volvoretas xentís, esparexidas</l>
-            <l met="3 4 6 7 10" enjamb="4" cert="0.9981" rhyme="C" metRg="3 6 10">Arredor d'unha lus q'ha de queimarvos;</l>
-            <l met="1 3 6 9 10" enjamb="4" cert="0.9969" rhyme="B" metRg="1 3 6 10">Almas cheas de duda, de fé espidas;</l>
-            <l met="1 3 6 8 10" enjamb="4" cert="0.9949" rhyme="C">D'unha eterna inorancia eternos parvos;</l>
-            <l met="1 4 8 10" enjamb="2" cert="0.9959" rhyme="D">Vermes envoltos n'o monton aceso</l>
-            <l met="1 4 8 10" enjamb="4" cert="0.9984" rhyme="D">D'osos de mortos, que chamás progreso:</l>
-          </lg>
-          <lg type="oitava_real" cert="0.5217">
-            <l met="2 3 6 10" enjamb="2" cert="0.9914" rhyme="E" metRg="2 6 10">Paráde un pouquichiñ'o fatigoso</l>
-            <l met="1 4 8 10" enjamb="4" cert="0.9983" rhyme="F">Paso, en que vades á rodar sin tino,</l>
-            <l met="2 4 6 10" enjamb="4" cert="0.9698" rhyme="E">E non ó vento dedes, enganoso,</l>
-            <l met="4 7 10" enjamb="4" cert="0.9913" rhyme="F" metRg="4 10">A balbucente vos d'un pelegrino,</l>
-            <l met="1 3 4 6 10" enjamb="4" cert="0.9786" rhyme="E" metRg="1 3 6 10">Sombra d'un sol que nace esprendoroso,</l>
-            <l met="4 8 10" enjamb="5" cert="0.86" rhyme="F">Póla esgallada de xigante pino,</l>
-            <l met="2 4 6 8 10" enjamb="4" cert="0.9917" rhyme="G">Recordo vivo d'unha idá pasada</l>
-            <l met="3 6 10" enjamb="5" cert="0.9967" rhyme="G">Entr'o polvo d'os tempos enterrada.</l>
-          </lg>
-          <lg type="oitava_real" cert="0.5181">
-            <l met="4 8 10" enjamb="4" cert="0.9258" rhyme="H">A vos amiga q'hastra vós s'astreve</l>
-            <l met="1 3 6 7 8 10" enjamb="2" cert="0.9967" rhyme="I" metRg="1 3 6 8 10">É de xente de paz. Eu sonvos ave</l>
-            <l met="2 6 7 10" enjamb="4" cert="0.9983" rhyme="H" metRg="2 6 10">De pio morosiño y-áas de neve,</l>
-            <l met="2 4 8 10" enjamb="5" cert="0.9923" rhyme="I">Que só aniñar n'os campanarios sabe.</l>
-            <l met="2 4 6 8 10" enjamb="3" cert="0.9954" rhyme="H">Dend'éles colle lus, dend'éles bebe</l>
-            <l met="2 4 8 11" enjamb="4" cert="0.9981" rhyme="I" metRg="-1">O incenso en ondas que rubíu d'a nave,</l>
-            <l met="4 8 10" enjamb="4" cert="0.995" rhyme="J">E cando cai esborrallad'a torre</l>
-            <l met="1 4 7 9" enjamb="5" cert="0.9976" rhyme="J">Mirra as aliñas, e piando morre.</l>
-          </lg>
-          <lg type="oitava_real" cert="0.4603">
-            <l met="4 6 10" enjamb="4" cert="0.9973" rhyme="K">Cando teñades esta vos ouido,</l>
-            <l met="2 6 10" enjamb="4" cert="0.9802" rhyme="-">Cal éco de fantástica vïola,</l>
-            <l met="1 3 6 10" enjamb="4" cert="0.9978" rhyme="K">Xa esta sombra terá desparecido,</l>
-            <l met="1 3 6 8 10" enjamb="5" cert="0.6841" rhyme="L">Cinza solo quizáis será esta póla:</l>
-            <l met="2 5 6 10" enjamb="4" cert="0.9907" rhyme="K" metRg="2 6 10">Estonces, que tral'último queixido,</l>
-            <l met="1 4 6 7 8 10" enjamb="4" cert="0.9103" rhyme="L" metRg="1 4 6 8 10">Solo será un cadavre est'ave tola,</l>
-            <l met="1 4 8 9" enjamb="4" cert="0.986" rhyme="M" metRg="1 4 9">Almas, volved'ó voso afan, voade,</l>
-            <l met="2 4 6 10" enjamb="5" cert="0.9984" rhyme="M">Buscad'o fin d'a cega humanidade!</l>
-          </lg>
-          <lg type="oitava_real" cert="0.5198">
-            <l met="1 2 3 6 8 10" enjamb="3" cert="0.9976" rhyme="N" metRg="1 3 6 8 10">¡Eu non podo seguirvos! Si amo tanto</l>
-            <l met="3 5 7 9" enjamb="3" cert="0.6634" rhyme="Ñ">O progreso y-a lus, ¿porqué n'a frente</l>
-            <l met="2 3 6 10" enjamb="2" cert="0.9961" rhyme="N" metRg="2 6 10">Grabado hei de levar o desencanto</l>
-            <l met="1 3 6 8 10" enjamb="5" cert="0.9978" rhyme="Ñ">D'esta doc'ilusion q'o peito sente?</l>
-            <l met="2 6 10" enjamb="3" cert="0.9969" rhyme="N">¿Por qué, cando profétecos levanto</l>
-            <l met="3 5 6 8 10" enjamb="3" cert="0.9967" rhyme="Ñ" metRg="3 6 8 10">Ó porvir os meus ollos, tristemente,</l>
-            <l met="1 4 8 10" enjamb="4" cert="0.9979" rhyme="O">Fírem'a sén remordemento xordo,</l>
-            <l met="4 6 10" enjamb="5" cert="0.998" rhyme="O">E d'os pasados tempos me recordo?</l>
-          </lg>
-          <lg type="oitava_real" cert="0.516">
-            <l met="2 4 6 10" enjamb="3" cert="0.5582" rhyme="P">Medroña queixa espállase n'o vento</l>
-            <l met="3 6 10" enjamb="4" cert="0.9982" rhyme="Q">Por cibdades e vilas á redonda,</l>
-            <l met="1 3 5 9" enjamb="4" cert="0.9944" rhyme="P">Qu'inda zoa con tanto sentimento</l>
-            <l met="4 8 9" enjamb="5" cert="0.9983" rhyme="Q" metRg="4 9">Como n'a praia cando toupa a onda.</l>
-            <l met="1 3 6 7 10" enjamb="5" cert="0.7036" rhyme="P" metRg="1 3 6 10">Ese triste queixido, ese lamento,</l>
-            <l met="2 4 6 7 9" enjamb="4" cert="0.9756" rhyme="Q" metRg="2 4 6 9">D'alguén vos sai que sôfre pena fonda...</l>
-            <l met="1 3 6 8 10" enjamb="4" cert="0.9948" rhyme="R">É o pasado que morre! A lira daime,</l>
-            <l met="3 4 6 10" enjamb="5" cert="0.9975" rhyme="R" metRg="3 6 10">E si canto ése morto... perdonaime.</l>
-          </lg>
-          <lg type="oitava_real" cert="0.5198">
-            <l met="1 2 6 10" enjamb="4" cert="0.9972" rhyme="S" metRg="2 6 10">Sí, eu cántovol-a vida n'o pasado;</l>
-            <l met="1 3 6 10" enjamb="4" cert="0.9981" rhyme="T">Qu'outros canten a vida n'o futuro:</l>
-            <l met="1 2 4 6 8 10" enjamb="4" cert="0.9983" rhyme="S" metRg="2 4 6 8 10">Eu d'un tesouro sei qu'está olvidado,</l>
-            <l met="4 6 8 10" enjamb="5" cert="0.995" rhyme="T">E pr'a sacal-o á lus a terra furo.</l>
-            <l met="2 3 4 6 9" enjamb="3" cert="0.9958" rhyme="S" metRg="2 4 6 9">S'o tempo é sempr'o mesmo, y-agarrado</l>
-            <l met="1 4 8 10" enjamb="4" cert="0.9977" rhyme="T">Vai o presente ó que pasou, seguro,</l>
-            <l met="1 3 4 6 8 10" enjamb="4" cert="0.9977" rhyme="U" metRg="1 3 6 8 10">Pódia ser, ben n'a vila, ben n'aldea,</l>
-            <l met="1 4 7 8 10" enjamb="5" cert="0.9978" rhyme="U" metRg="1 4 8 10">Q'útil pr'a moitos o meu canto sea.</l>
-          </lg>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
+            <lg type="oitava_real" cert="0.5217">
+              <l met="1 4 8 10" enjamb="3" cert="0.9624" rhyme="B">Almas ardentes pr'a chorar nacidas</l>
+              <l met="1 3 6 7 8 10" enjamb="4" cert="0.8782" rhyme="C" metRg="1 3 6 8 10">Unha cencia que Dios non quixo darvos;</l>
+              <l met="3 6 10" enjamb="3" cert="0.9327" rhyme="B">Volvoretas xentís, esparexidas</l>
+              <l met="3 4 6 7 10" enjamb="4" cert="0.9981" rhyme="C" metRg="3 6 10">Arredor d'unha lus q'ha de queimarvos;</l>
+              <l met="1 3 6 9 10" enjamb="4" cert="0.9969" rhyme="B" metRg="1 3 6 10">Almas cheas de duda, de fé espidas;</l>
+              <l met="1 3 6 8 10" enjamb="4" cert="0.9949" rhyme="C">D'unha eterna inorancia eternos parvos;</l>
+              <l met="1 4 8 10" enjamb="2" cert="0.9959" rhyme="D">Vermes envoltos n'o monton aceso</l>
+              <l met="1 4 8 10" enjamb="4" cert="0.9984" rhyme="D">D'osos de mortos, que chamás progreso:</l>
+            </lg>
+            <lg type="oitava_real" cert="0.5217">
+              <l met="2 3 6 10" enjamb="2" cert="0.9914" rhyme="E" metRg="2 6 10">Paráde un pouquichiñ'o fatigoso</l>
+              <l met="1 4 8 10" enjamb="4" cert="0.9983" rhyme="F">Paso, en que vades á rodar sin tino,</l>
+              <l met="2 4 6 10" enjamb="4" cert="0.9698" rhyme="E">E non ó vento dedes, enganoso,</l>
+              <l met="4 7 10" enjamb="4" cert="0.9913" rhyme="F" metRg="4 10">A balbucente vos d'un pelegrino,</l>
+              <l met="1 3 4 6 10" enjamb="4" cert="0.9786" rhyme="E" metRg="1 3 6 10">Sombra d'un sol que nace esprendoroso,</l>
+              <l met="4 8 10" enjamb="5" cert="0.86" rhyme="F">Póla esgallada de xigante pino,</l>
+              <l met="2 4 6 8 10" enjamb="4" cert="0.9917" rhyme="G">Recordo vivo d'unha idá pasada</l>
+              <l met="3 6 10" enjamb="5" cert="0.9967" rhyme="G">Entr'o polvo d'os tempos enterrada.</l>
+            </lg>
+            <lg type="oitava_real" cert="0.5181">
+              <l met="4 8 10" enjamb="4" cert="0.9258" rhyme="H">A vos amiga q'hastra vós s'astreve</l>
+              <l met="1 3 6 7 8 10" enjamb="2" cert="0.9967" rhyme="I" metRg="1 3 6 8 10">É de xente de paz. Eu sonvos ave</l>
+              <l met="2 6 7 10" enjamb="4" cert="0.9983" rhyme="H" metRg="2 6 10">De pio morosiño y-áas de neve,</l>
+              <l met="2 4 8 10" enjamb="5" cert="0.9923" rhyme="I">Que só aniñar n'os campanarios sabe.</l>
+              <l met="2 4 6 8 10" enjamb="3" cert="0.9954" rhyme="H">Dend'éles colle lus, dend'éles bebe</l>
+              <l met="2 4 8 11" enjamb="4" cert="0.9981" rhyme="I" metRg="-1">O incenso en ondas que rubíu d'a nave,</l>
+              <l met="4 8 10" enjamb="4" cert="0.995" rhyme="J">E cando cai esborrallad'a torre</l>
+              <l met="1 4 7 9" enjamb="5" cert="0.9976" rhyme="J">Mirra as aliñas, e piando morre.</l>
+            </lg>
+            <lg type="oitava_real" cert="0.4603">
+              <l met="4 6 10" enjamb="4" cert="0.9973" rhyme="K">Cando teñades esta vos ouido,</l>
+              <l met="2 6 10" enjamb="4" cert="0.9802" rhyme="-">Cal éco de fantástica vïola,</l>
+              <l met="1 3 6 10" enjamb="4" cert="0.9978" rhyme="K">Xa esta sombra terá desparecido,</l>
+              <l met="1 3 6 8 10" enjamb="5" cert="0.6841" rhyme="L">Cinza solo quizáis será esta póla:</l>
+              <l met="2 5 6 10" enjamb="4" cert="0.9907" rhyme="K" metRg="2 6 10">Estonces, que tral'último queixido,</l>
+              <l met="1 4 6 7 8 10" enjamb="4" cert="0.9103" rhyme="L" metRg="1 4 6 8 10">Solo será un cadavre est'ave tola,</l>
+              <l met="1 4 8 9" enjamb="4" cert="0.986" rhyme="M" metRg="1 4 9">Almas, volved'ó voso afan, voade,</l>
+              <l met="2 4 6 10" enjamb="5" cert="0.9984" rhyme="M">Buscad'o fin d'a cega humanidade!</l>
+            </lg>
+            <lg type="oitava_real" cert="0.5198">
+              <l met="1 2 3 6 8 10" enjamb="3" cert="0.9976" rhyme="N" metRg="1 3 6 8 10">¡Eu non podo seguirvos! Si amo tanto</l>
+              <l met="3 5 7 9" enjamb="3" cert="0.6634" rhyme="Ñ">O progreso y-a lus, ¿porqué n'a frente</l>
+              <l met="2 3 6 10" enjamb="2" cert="0.9961" rhyme="N" metRg="2 6 10">Grabado hei de levar o desencanto</l>
+              <l met="1 3 6 8 10" enjamb="5" cert="0.9978" rhyme="Ñ">D'esta doc'ilusion q'o peito sente?</l>
+              <l met="2 6 10" enjamb="3" cert="0.9969" rhyme="N">¿Por qué, cando profétecos levanto</l>
+              <l met="3 5 6 8 10" enjamb="3" cert="0.9967" rhyme="Ñ" metRg="3 6 8 10">Ó porvir os meus ollos, tristemente,</l>
+              <l met="1 4 8 10" enjamb="4" cert="0.9979" rhyme="O">Fírem'a sén remordemento xordo,</l>
+              <l met="4 6 10" enjamb="5" cert="0.998" rhyme="O">E d'os pasados tempos me recordo?</l>
+            </lg>
+            <lg type="oitava_real" cert="0.516">
+              <l met="2 4 6 10" enjamb="3" cert="0.5582" rhyme="P">Medroña queixa espállase n'o vento</l>
+              <l met="3 6 10" enjamb="4" cert="0.9982" rhyme="Q">Por cibdades e vilas á redonda,</l>
+              <l met="1 3 5 9" enjamb="4" cert="0.9944" rhyme="P">Qu'inda zoa con tanto sentimento</l>
+              <l met="4 8 9" enjamb="5" cert="0.9983" rhyme="Q" metRg="4 9">Como n'a praia cando toupa a onda.</l>
+              <l met="1 3 6 7 10" enjamb="5" cert="0.7036" rhyme="P" metRg="1 3 6 10">Ese triste queixido, ese lamento,</l>
+              <l met="2 4 6 7 9" enjamb="4" cert="0.9756" rhyme="Q" metRg="2 4 6 9">D'alguén vos sai que sôfre pena fonda...</l>
+              <l met="1 3 6 8 10" enjamb="4" cert="0.9948" rhyme="R">É o pasado que morre! A lira daime,</l>
+              <l met="3 4 6 10" enjamb="5" cert="0.9975" rhyme="R" metRg="3 6 10">E si canto ése morto... perdonaime.</l>
+            </lg>
+            <lg type="oitava_real" cert="0.5198">
+              <l met="1 2 6 10" enjamb="4" cert="0.9972" rhyme="S" metRg="2 6 10">Sí, eu cántovol-a vida n'o pasado;</l>
+              <l met="1 3 6 10" enjamb="4" cert="0.9981" rhyme="T">Qu'outros canten a vida n'o futuro:</l>
+              <l met="1 2 4 6 8 10" enjamb="4" cert="0.9983" rhyme="S" metRg="2 4 6 8 10">Eu d'un tesouro sei qu'está olvidado,</l>
+              <l met="4 6 8 10" enjamb="5" cert="0.995" rhyme="T">E pr'a sacal-o á lus a terra furo.</l>
+              <l met="2 3 4 6 9" enjamb="3" cert="0.9958" rhyme="S" metRg="2 4 6 9">S'o tempo é sempr'o mesmo, y-agarrado</l>
+              <l met="1 4 8 10" enjamb="4" cert="0.9977" rhyme="T">Vai o presente ó que pasou, seguro,</l>
+              <l met="1 3 4 6 8 10" enjamb="4" cert="0.9977" rhyme="U" metRg="1 3 6 8 10">Pódia ser, ben n'a vila, ben n'aldea,</l>
+              <l met="1 4 7 8 10" enjamb="5" cert="0.9978" rhyme="U" metRg="1 4 8 10">Q'útil pr'a moitos o meu canto sea.</l>
+            </lg>
+          </div>  
+          <div type="poem-section" subtype="subpoem">
             <head>I</head>
             <lg type="romancillo" cert="0.7474">
               <l met="1 5 7" enjamb="3" cert="0.9471" rhyme="-">Preto d'a cibdá d'Ourense,</l>
@@ -783,7 +785,7 @@
               <l met="1 3 5 7" enjamb="5" cert="0.9977" rhyme="z">Solo aquí, Martiño e Rosa.</l>
             </lg>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <head>II</head>
             <lg type="romancillo" cert="0.6558">
               <l met="2 4 7" enjamb="2" cert="0.9949" rhyme="-">Alá pol-o ano de gracia</l>
@@ -854,7 +856,7 @@
               <l met="1 5 7" enjamb="5" cert="0.9979" rhyme="aj">Nóivos ó sair d'a misa.</l>
             </lg>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <head>III</head>
             <lg type="romancillo" cert="0.7511">
               <l met="1 3 7" enjamb="3" cert="0.997" rhyme="ak">Moito deben de quererse</l>
@@ -1033,7 +1035,7 @@
               <l met="2 5 7" enjamb="5" cert="0.9979" rhyme="ay">Que ch'hei d' arrincal'a lengua!»</l>
             </lg>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <head>IV</head>
             <lg type="romancillo" cert="0.513">
               <l met="2 6 9 13" enjamb="2" cert="0.9884" rhyme="AZ" metRg="-1">Namentres, ¡coitadiña! a nena namorada,</l>
@@ -1178,7 +1180,7 @@
               <l met="2 4 7" enjamb="5" cert="0.98" rhyme="ck">Cantóu, ventando a mañá.</l>
             </lg>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <head>V</head>
             <lg type="stanza">
               <l met="2 5 7" enjamb="5" cert="0.7824" rhyme="cm">—Moito madrugas huxe,</l>
@@ -1381,7 +1383,7 @@
               <l met="1 2 4 8 10" enjamb="5" cert="0.9974" rhyme="EW" metRg="1 4 8 10">»Non hai razon pra que co'a duda loite.»</l>
             </lg>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <lg type="octavilla" cert="0.5791">
               <l met="2 4 6" enjamb="3" cert="0.9982" rhyme="-">Brillóu, enton, de súpeto,</l>
               <l met="2 4 6" enjamb="4" cert="0.9982" rhyme="ex">N'os céos un relampo,</l>
@@ -1482,7 +1484,7 @@
               <l met="2 4 7" enjamb="4" cert="0.9613" rhyme="fw">Por greñas rayos solares,</l>
               <l met="2 3 7" enjamb="5" cert="0.9981" rhyme="fv" metRg="2 7">¡Por risa... un amañecer!</l>
             </lg>
-            <div type="poem-section">
+            <div type="poem-section" subtype="subpoem">
               <lg type="octavilla" cert="0.5791">
                 <l met="1 3 7" enjamb="2" cert="0.6699" rhyme="-">Vendo tanta maravilla</l>
                 <l met="2 5 7" enjamb="3" cert="0.9952" rhyme="fx">Metida en tan curto espacio,</l>
@@ -1500,7 +1502,7 @@
                 <l met="4 7" enjamb="4" cert="0.998" rhyme="gb">O milagroso cristal;</l>
                 <l met="4 7" enjamb="3" cert="0.9979" rhyme="-">Pero d'os seus pensamentos</l>
                 <l met="2 4 7" enjamb="4" cert="0.9983" rhyme="gc">Segunda ves asaltado,</l>
-                <l met="2 5 8" enjamb="5" cert="0.9976" rhyme="gc">Decindo:—«¡Estóu rematado!»</l>
+                <l met="2 5 8" enjamb="5" cert="0.9976" rhyme="GC">Decindo:—«¡Estóu rematado!»</l>
                 <l met="2 4 5 7" enjamb="5" cert="0.9981" rhyme="gb" metRg="2 4 7">Tiróuno d'un saque ó val.</l>
               </lg>
               <lg type="octavilla" cert="0.5791">
@@ -1525,7 +1527,7 @@
               </lg>
             </div>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <head>VI</head>
             <lg type="sexteto_lira" cert="0.4969">
               <l met="4 6 8 10 11" enjamb="4" cert="0.9981" rhyme="GJ" metRg="-1">S'a tradicion que sigo n'algo non mente,</l>
@@ -1612,7 +1614,7 @@
               <l met="2 4" enjamb="5" cert="0.9978" rhyme="hh">Aquél cristal.</l>
             </lg>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <lg type="sexteto_lira" cert="0.4966">
               <l met="2 3 6 9 12 13" enjamb="5" cert="0.9976" rhyme="-" metRg="-1">«¡Asús, qué galanura!—repuxo—¿Estarei cega?</l>
               <l met="2 6 9 13" enjamb="3" cert="0.9979" rhyme="-" metRg="-1">Vestida de galleg'a Reina d'hermosura</l>
@@ -1678,7 +1680,7 @@
               <l met="1 3 5 7" enjamb="5" cert="0.9982" rhyme="ht">¡Ei, pr'o cortello, éi!...»</l>
             </lg>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <head>VII</head>
             <lg type="romancillo" cert="0.7511">
               <l met="1 3 5 7" enjamb="3" cert="0.9984" rhyme="-">Unha noite azul d'Agosto</l>
@@ -1830,7 +1832,7 @@
               <l met="2 5 7" enjamb="4" cert="0.7663" rhyme="-">De darvos a mesma órde</l>
               <l met="3 7" enjamb="5" cert="0.9979" rhyme="if">O pregoeiro se encarga.»</l>
             </lg>
-            <div type="poem-section">
+            <div type="poem-section" subtype="subpoem">
               <lg type="romancillo" cert="0.7511">
                 <l met="4 7" enjamb="4" cert="0.9982" rhyme="-">Cando da igrexa saíron</l>
                 <l met="1 3 5 7" enjamb="4" cert="0.9983" rhyme="if">Cantos dentro d'éla estaban,</l>
@@ -1955,7 +1957,7 @@
                 <l met="1 2 5 7" enjamb="5" cert="0.9979" rhyme="io" metRg="2 5 7">—Non xures por Dios, Martiño.</l>
                 <l met="1 4 7" enjamb="5" cert="0.9978" rhyme="ip">—¿Pénsas morrerte, rapaza?</l>
                 <l met="1 4 5 7" enjamb="4" cert="0.9967" rhyme="-" metRg="1 4 7">—¡Non; per'a conta éch'a mesma;</l>
-                <l met="1 4 8" enjamb="5" cert="0.9973" rhyme="ip">Penso casarme!...—¡Acabáras!</l>
+                <l met="1 4 8" enjamb="5" cert="0.9973" rhyme="IP">Penso casarme!...—¡Acabáras!</l>
               </lg>
               <lg type="romancillo" cert="0.7511">
                 <l met="1 3 5 7" enjamb="3" cert="0.6734" rhyme="-">—Pois o qu'é por min... agora</l>
@@ -1988,7 +1990,7 @@
                 <l met="2 4 7" enjamb="5" cert="0.9983" rhyme="ip">—¡Martiño... a Virxe m'o manda!</l>
               </lg>
             </div>
-            <div type="poem-section">
+            <div type="poem-section" subtype="subpoem">
               <head>VIII</head>
               <lg type="romancillo" cert="0.7511">
                 <l met="1 3 7" enjamb="3" cert="0.9978" rhyme="-">N'esto Rosa arretiróuse</l>
@@ -2029,7 +2031,7 @@
                 <l met="1 4 7" enjamb="5" cert="0.998" rhyme="iv">—Car'onde queiras, Martiño.</l>
               </lg>
             </div>
-            <div type="poem-section">
+            <div type="poem-section" subtype="subpoem">
               <head>IX</head>
               <lg type="romancillo" cert="0.7511">
                 <l met="4 5 7" enjamb="3" cert="0.9941" rhyme="iw" metRg="4 7">Pol-a mañá d'o outro dia,</l>
@@ -2175,7 +2177,7 @@
               </lg>
             </div>
           </div>
-          <div type="poem-section">
+          <div type="poem-section" subtype="subpoem">
             <head>X</head>
             <lg type="serventesio" cert="0.5457">
               <l met="2 6 9 13" enjamb="4" cert="0.6752" rhyme="JE" metRg="-1">Leutores, s'olvidando d'o mund'os traballiños</l>
@@ -3138,7 +3140,7 @@
             <l met="3 4 6 9" enjamb="3" cert="0.9817" rhyme="A" metRg="4 6 9">N'o xardin unha noite sentada</l>
             <l met="3 6 9" enjamb="3" cert="0.894" rhyme="-">Ó refrexo d'o branco luar,</l>
             <l met="1 3 6 9" enjamb="3" cert="0.9977" rhyme="B">Unha nena choraba sin trégolas</l>
-            <l met="3 4 6 8" enjamb="5" cert="0.9947" rhyme="a" metRg="4 6 8">Os desdés d'un ingrato galan.</l>
+            <l met="3 4 6 8" enjamb="5" cert="0.9947" rhyme="A" metRg="4 6 8">Os desdés d'un ingrato galan.</l>
             <l met="3 6 9" enjamb="4" cert="0.9955" rhyme="B">Y-a coitada entre queixas decia:</l>
             <l met="1 3 5 6 9" enjamb="4" cert="0.9984" rhyme="C" metRg="1 3 5 9">«Xa n'o mundo non teño ninguén,</l>
             <l met="1 3 5 6 8 9" enjamb="3" cert="0.9977" rhyme="-" metRg="1 3 5 9">Vou morrer e non ven os meus ollos</l>

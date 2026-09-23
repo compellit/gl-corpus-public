@@ -132,7 +132,7 @@
     <front/>
     <body>
       <div type="poem">
-        <div type="poem-section" rend="stars-below">
+        <div type="poem-section" subtype="subpoem" rend="stars-below">
           <head>Introducion</head>
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
@@ -182,7 +182,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section" rend="stars-below">
+        <div type="poem-section" subtype="subpoem" rend="stars-below">
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
               <l met="1 4 7" enjamb="4" cert="0.9961" rhyme="i">Xa miña nai m’o dicía:</l>
@@ -226,7 +226,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section" rend="stars-below">
+        <div type="poem-section" subtype="subpoem" rend="stars-below">
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
               <l met="1 3 4 7" metRg="1 3 7" enjamb="5" cert="0.9983" rhyme="p">Todo vai caro n’a vida.</l>
@@ -272,7 +272,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
               <l met="1 2 4 7" metRg="2 4 7" enjamb="4" cert="0.9981" rhyme="y">Mais todos van compunxidos,</l>
@@ -318,7 +318,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <head>I</head>
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
@@ -578,7 +578,7 @@
             <lg type="tercerilla" cert="0.9856">
               <l met="1 2 5 7" metRg="2 5 7" enjamb="5" cert="0.9933" rhyme="ci">”¡Groria á Añon!—en altas preces,</l>
               <l met="1 2 5 7" metRg="2 5 7" enjamb="5" cert="0.6055" rhyme="cj">¡Groria á Añon!—berraron todos</l>
-              <l met="1 2 4 6 8" metRg="2 4 6 8" enjamb="5" cert="0.8986" rhyme="ci">¡Groria á Añon!„—por catro veces;</l>
+              <l met="1 2 4 6 8" metRg="2 4 6 8" enjamb="5" cert="0.8986" rhyme="CI">¡Groria á Añon!„—por catro veces;</l>
             </lg>
             <lg type="tercerilla" cert="0.6584">
               <l met="2 5 7" enjamb="3" cert="0.988" rhyme="cj">E todos, de novo oindo</l>
@@ -604,11 +604,11 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <head>II</head>
           <lg type="stanza">
             <lg type="tercerilla" cert="0.9856">
-              <l met="1 4 6 7 8" metRg="1 4 6 8" enjamb="5" cert="0.9982" rhyme="cn">—Mestre Farruco!... ¿Él é certo?</l>
+              <l met="1 4 6 7 8" metRg="1 4 6 8" enjamb="5" cert="0.9982" rhyme="CN">—Mestre Farruco!... ¿Él é certo?</l>
               <l met="1 2 3 5 7" metRg="1 3 5 7" enjamb="5" cert="0.9984" rhyme="-">¿Tí aquí? ¡Nunca Dios me dera!</l>
               <l met="2 4 7" enjamb="5" cert="0.998" rhyme="cn">¿Estóu soñando ou desperto?</l>
             </lg>
@@ -695,7 +695,7 @@
               <l met="2 5 7" enjamb="4" cert="0.9955" rhyme="dc">A loita sinistra e fera;</l>
             </lg>
             <lg type="tercerilla" cert="0.9856">
-              <l met="2 4 5 8" metRg="2 4 8" enjamb="4" cert="0.9982" rhyme="dd">Se d’ela conta eu lle dira,</l>
+              <l met="2 4 5 8" metRg="2 4 8" enjamb="4" cert="0.9982" rhyme="DD">Se d’ela conta eu lle dira,</l>
               <l met="5 7" enjamb="4" cert="0.9582" rhyme="-">Cal me redimíu d’os foros</l>
               <l met="2 7" enjamb="5" cert="0.998" rhyme="dd">D’a fame me redimira.</l>
             </lg>
@@ -770,7 +770,7 @@
               <l met="3 7" enjamb="4" cert="0.9977" rhyme="ds">Dudaría... dudaría...</l>
             </lg>
             <lg type="tercerilla" cert="0.9856">
-              <l met="1 3 4 5 8" metRg="1 3 5 8" enjamb="3" cert="0.9271" rhyme="dt">—Vel’ahí tés—ende acabando</l>
+              <l met="1 3 4 5 8" metRg="1 3 5 8" enjamb="3" cert="0.9271" rhyme="DT">—Vel’ahí tés—ende acabando</l>
               <l met="2 4 7" enjamb="3" cert="0.8745" rhyme="-">Tornóu—porque eu me queixaba</l>
               <l met="2 5 7" enjamb="4" cert="0.998" rhyme="dt">D’a falta de paz en que ando;</l>
             </lg>
@@ -906,7 +906,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <head>III</head>
           <lg type="stanza">
             <lg type="tercerilla" cert="0.9917">
@@ -1221,7 +1221,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <head>IV</head>
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
@@ -1551,7 +1551,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <head>V</head>
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
@@ -1833,7 +1833,7 @@
               <l met="3 7" enjamb="5" cert="0.9981" rhyme="lo">O de terte peneirado!</l>
             </lg>
             <lg type="tercerilla" cert="0.9856">
-              <l met="2 5 7 8" metRg="2 5 8" enjamb="5" cert="0.9968" rhyme="lp">—¿Pra qué me metiche ahí drento?</l>
+              <l met="2 5 7 8" metRg="2 5 8" enjamb="5" cert="0.9968" rhyme="LP">—¿Pra qué me metiche ahí drento?</l>
               <l met="2 3 5 7" metRg="2 5 7" enjamb="3" cert="0.9977" rhyme="-">—¿Pra qué? Pois logoi infrinxiche</l>
               <l met="2 4 7" enjamb="5" cert="0.9963" rhyme="lp">Cecais algun mandamento?</l>
             </lg>
@@ -1849,7 +1849,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <head>VI</head>
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
@@ -1864,7 +1864,7 @@
             </lg>
             <lg type="tercerilla" cert="0.9856">
               <l met="2 4 7" enjamb="3" cert="0.9921" rhyme="lu">Detrás quedábase Niza</l>
-              <l met="2 4 6 8" enjamb="4" cert="0.6236" rhyme="lv">C’os seus alcáz’res de mármor,</l>
+              <l met="2 4 6 8" enjamb="4" cert="0.6236" rhyme="LV">C’os seus alcáz’res de mármor,</l>
               <l met="2 4 7" enjamb="4" cert="0.9976" rhyme="lu">Envolta en névoa sombriza,</l>
             </lg>
             <lg type="tercerilla" cert="0.9917">
@@ -2115,7 +2115,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <head>VII</head>
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
@@ -2283,7 +2283,7 @@
             <lg type="tercerilla" cert="0.9856">
               <l met="2 5 7" enjamb="3" cert="0.743" rhyme="ñx">Pasmados de tal grandeza</l>
               <l met="1 4 7" enjamb="4" cert="0.9965" rhyme="-">Chóscanse o ollo, dicindo:</l>
-              <l met="1 2 4 5 8" metRg="2 4 8" enjamb="5" cert="0.9971" rhyme="ñx">”¡Cómo ha de ser!...„ c’o a cabeza.</l>
+              <l met="1 2 4 5 8" metRg="2 4 8" enjamb="5" cert="0.9971" rhyme="ÑX">”¡Cómo ha de ser!...„ c’o a cabeza.</l>
             </lg>
             <lg type="tercerilla" cert="0.9917">
               <l met="2 5 7" enjamb="3" cert="0.9982" rhyme="ñy">De pronto, por toda a nave</l>
@@ -2328,7 +2328,7 @@
             <lg type="tercerilla" cert="0.9856">
               <l met="2 3 5 6 7" metRg="2 5 7" enjamb="4" cert="0.9983" rhyme="oh">Pra quen toda cencia é vana,</l>
               <l met="2 4 7" enjamb="3" cert="0.9984" rhyme="-">Que sempre que ora confirma</l>
-              <l met="4 8" enjamb="5" cert="0.9982" rhyme="oh">A teoría darwiniana.</l>
+              <l met="4 8" enjamb="5" cert="0.9982" rhyme="OH">A teoría darwiniana.</l>
             </lg>
             <lg type="tercerilla" cert="0.9917">
               <l met="2 4 7" enjamb="2" cert="0.9966" rhyme="oi">O Papa, n’esto, vestido</l>
@@ -2414,7 +2414,7 @@
             </lg>
           </lg>
         </div>
-        <div type="poem-section">
+        <div type="poem-section" subtype="subpoem">
           <head>VIII</head>
           <lg type="stanza-visual">
             <lg type="tercerilla" cert="0.9917">
@@ -2505,7 +2505,7 @@
             <lg type="tercerilla" cert="0.9856">
               <l met="1 3 4 6 7" metRg="1 3 7" enjamb="3" cert="0.9603" rhyme="pq">Canto tés diante os teus ollos</l>
               <l met="1 5 7" enjamb="4" cert="0.998" rhyme="-">Débese d’a fe á gazúa,</l>
-              <l met="1 3 5 8" enjamb="5" cert="0.9981" rhyme="pq">Oue non respeta ferrollos.</l>
+              <l met="1 3 5 8" enjamb="5" cert="0.9981" rhyme="PQ">Oue non respeta ferrollos.</l>
             </lg>
             <lg type="tercerilla" cert="0.9917">
               <l met="2 5 7" enjamb="3" cert="0.8621" rhyme="pr">¿E queres con tal grandeza</l>
@@ -2624,7 +2624,7 @@
             </lg>
             <lg type="tercerilla" cert="0.9856">
               <l met="1 3 5 7" enjamb="4" cert="0.9886" rhyme="qp">Treme o chau, vacila a roca;</l>
-              <l met="1 5 6 8" metRg="1 6 8" enjamb="2" cert="0.9922" rhyme="qo">¡Rompe en cada peito un odeo</l>
+              <l met="1 5 6 8" metRg="1 6 8" enjamb="2" cert="0.9922" rhyme="QO">¡Rompe en cada peito un odeo</l>
               <l met="1 3 7" enjamb="5" cert="0.9983" rhyme="qp">E un ultraxe en cada boca!</l>
             </lg>
           </lg>

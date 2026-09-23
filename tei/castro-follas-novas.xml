@@ -1733,7 +1733,7 @@
               <l met="1 4 7" enjamb="5" cert="0.8197" rhyme="-">¡Ay! miña virxe d’o Carme,</l>
               <l met="2 4 6 7" enjamb="5" cert="0.9982" rhyme="a" metRg="2 4 7">Que á miña filla está enferma!</l>
               <l met="1 2 7" enjamb="5" cert="0.9676" rhyme="-" metRg="2 7">¡Ay Dios! que m’a enfeitizaron...</l>
-              <l met="1 4 5 8" enjamb="5" cert="0.998" rhyme="a" metRg="1 4 8">¡Ay! qu’a abafou un-ha meiga’.</l>
+              <l met="1 4 5 8" enjamb="5" cert="0.998" rhyme="A" metRg="1 4 8">¡Ay! qu’a abafou un-ha meiga’.</l>
               <l met="1 2 4 7" enjamb="4" cert="0.9973" rhyme="-" metRg="2 4 7">Non foras ti tan bonita,</l>
               <l met="1 3 7" enjamb="5" cert="0.9982" rhyme="a">Naide envidia che tivera.</l>
               <l met="1 4 7" enjamb="4" cert="0.9938" rhyme="-">Prenda d’as miñas entrañas,</l>
@@ -2184,7 +2184,7 @@
             <l met="1 3 7" enjamb="4" cert="0.9227" rhyme="u">Linda rosa á d’o lunar,</l>
             <l met="2 7" enjamb="3" cert="0.9967" rhyme="t">As grandes tras d’as pequenas,</l>
             <l met="1 4 7" enjamb="3" cert="0.9094" rhyme="u">Un-ha tras outra á chamar</l>
-            <l met="2 4 5 8" enjamb="4" cert="0.9983" rhyme="u" metRg="2 4 8">A tua porta han de chegar,</l>
+            <l met="2 4 5 8" enjamb="4" cert="0.9983" rhyme="U" metRg="2 4 8">A tua porta han de chegar,</l>
             <l met="2 4 5 6 10" enjamb="4" cert="0.9974" rhyme="V" metRg="2 4 6 10">Que naide, tal é á forza d’o destino,</l>
             <l met="1 3 5 6" enjamb="5" cert="0.9984" rhyme="v" metRg="1 3 6">Naide torce ó seu sino.</l>
           </lg>
@@ -2524,11 +2524,11 @@
             <l met="1 4 6 7" enjamb="4" cert="0.9976" rhyme="-" metRg="1 4 7">—Mais a que así querer sabe</l>
             <l met="1 2 4 5 7" enjamb="4" cert="0.998" rhyme="-" metRg="2 4 7">Non debe ter pai n’irman,</l>
             <l met="2 4 6 8" enjamb="4" cert="0.9984" rhyme="-">Nin borne, s’é qu’è casada,</l>
-            <l met="2 5 7 8" enjamb="5" cert="0.9797" rhyme="b" metRg="2 5 8">Nin fillos, s’acaso è nay.</l>
+            <l met="2 5 7 8" enjamb="5" cert="0.9797" rhyme="B" metRg="2 5 8">Nin fillos, s’acaso è nay.</l>
           </lg>
           <lg type="cantar" cert="0.8272">
             <l met="2 5 7" enjamb="4" cert="0.9948" rhyme="-">—Espanta o qu’estás decindo...</l>
-            <l met="1 2 3 6 8" enjamb="5" cert="0.9446" rhyme="b" metRg="1 3 6 8">Mais eu sinto qu’è verdá;</l>
+            <l met="1 2 3 6 8" enjamb="5" cert="0.9446" rhyme="B" metRg="1 3 6 8">Mais eu sinto qu’è verdá;</l>
             <l met="1 5 7" enjamb="3" cert="0.9965" rhyme="-">Lévame, señor, qu’irey</l>
             <l met="4 7" enjamb="4" cert="0.9975" rhyme="b">Onde me queiras levar...</l>
           </lg>
@@ -3002,7 +3002,7 @@
           </lg>
           <lg type="tercerilla" cert="0.8936">
             <l met="2 4 7" enjamb="3" cert="0.9975" rhyme="aa">E non parei de chorar</l>
-            <l met="1 8" enjamb="3" cert="0.9986" rhyme="ab">Nunc’hastra que de Castela</l>
+            <l met="1 8" enjamb="3" cert="0.9986" rhyme="AB">Nunc’hastra que de Castela</l>
             <l met="3 7" enjamb="5" cert="0.9975" rhyme="aa">Ouveronme de levar.</l>
           </lg>
           <lg type="romance" cert="0.5167">
@@ -3762,7 +3762,7 @@
           <lg type="stanza">
             <l met="4 5" enjamb="3" cert="0.7931" rhyme="-" metRg="5">E mentras qu’el dorme</l>
             <l met="1 3 6 9" enjamb="5" cert="0.9981" rhyme="C">Trist’imaxen d’a dor y á miseria.</l>
-            <l met="1 5 8" enjamb="5" cert="0.998" rhyme="e">Van e vên ¡á adoraren o Altísimo!</l>
+            <l met="1 5 8" enjamb="5" cert="0.998" rhyme="E">Van e vên ¡á adoraren o Altísimo!</l>
             <l met="3 6 9" enjamb="4" cert="0.8292" rhyme="C">Fariseyos, os grandes d’a térra,</l>
             <l met="3 6 9" enjamb="3" cert="0.9984" rhyme="-">Sin que o ver d’o inocente orfandade</l>
             <l met="2 5" enjamb="3" cert="0.9982" rhyme="e">Se calme d’os ricos</l>
@@ -4079,7 +4079,7 @@
             <l met="2 4 7" enjamb="3" cert="0.9968" rhyme="-">Como un-ha vaca, e gordiña</l>
             <l met="2 4 7" enjamb="5" cert="0.9985" rhyme="a">Como un-ha cocha pequeña.</l>
             <l met="1 2 4 5 6 7" enjamb="2" cert="0.995" rhyme="-" metRg="2 4 7">Hay viño á Dios dar, un viño</l>
-            <l met="3 6 8" enjamb="4" cert="0.9983" rhyme="a">D’o Riveiro, qu’è canela,</l>
+            <l met="3 6 8" enjamb="4" cert="0.9983" rhyme="A">D’o Riveiro, qu’è canela,</l>
             <l met="4 7" enjamb="3" cert="0.9974" rhyme="g">E par’a xente de menos</l>
             <l met="1 4 7" enjamb="3" cert="0.8377" rhyme="a">Hayno tamen d’o d’a terra,</l>
             <l met="1 2 4 6 7" enjamb="2" cert="0.9905" rhyme="g" metRg="2 4 7">Un pouco agriño, mais fresco</l>
@@ -4153,7 +4153,7 @@
             <l met="1 4 7" enjamb="5" cert="0.9983" rhyme="-">¡Ben po-la nena bonita!..</l>
             <l met="2 7" enjamb="5" cert="0.9984" rhyme="a">¡Que vivan as montañesas!</l>
             <l met="2 4 6 7" enjamb="4" cert="0.998" rhyme="-" metRg="2 4 7">Que vivan, pois loitar saben...</l>
-            <l met="2 4 6 8" enjamb="4" cert="0.5798" rhyme="a">—¡Si fixo trampa!..—él contesta</l>
+            <l met="2 4 6 8" enjamb="4" cert="0.5798" rhyme="A">—¡Si fixo trampa!..—él contesta</l>
             <l met="4 6 7" enjamb="4" cert="0.9984" rhyme="-" metRg="4 7">Avergonzado...—foy trampa,</l>
             <l met="2 5 7" enjamb="5" cert="0.9925" rhyme="a">Que sinon, nin cén com’ela.</l>
           </lg>
@@ -4244,7 +4244,7 @@
             <l met="2 4 7" enjamb="3" cert="0.9978" rhyme="k">O lume moy compangueira</l>
             <l met="2 4 7" enjamb="3" cert="0.9985" rhyme="-">C’os outros probes, e fura</l>
             <l met="3 7" enjamb="5" cert="0.9982" rhyme="k">Por antr’eles, por antrelas.</l>
-            <l met="1 4 8" enjamb="4" cert="0.9981" rhyme="o">Brinca por riba d’o cegó,</l>
+            <l met="1 4 8" enjamb="4" cert="0.9981" rhyme="O">Brinca por riba d’o cegó,</l>
             <l met="3 6 7" enjamb="4" cert="0.9983" rhyme="k" metRg="3 7">E que queiras, que non queiras,</l>
             <l met="1 4 7" enjamb="4" cert="0.9976" rhyme="o">Sempre tembrando de frio</l>
             <l met="2 5 7" enjamb="3" cert="0.9924" rhyme="k">E xorda como un-ha pedra,</l>
@@ -4672,7 +4672,7 @@
             <l met="4 6 7" enjamb="4" cert="0.9931" rhyme="b" metRg="4 7">Que che perdone, pois logo</l>
             <l met="3 7" enjamb="5" cert="0.9982" rhyme="a">A axuntarnos volveremos.</l>
             <l met="2 5 7" enjamb="5" cert="0.9983" rhyme="b">¡O crego volveuse tolo!</l>
-            <l met="2 4 6 8" enjamb="4" cert="0.9982" rhyme="c">¡Xuntarnos!... nunca mais, pensó,</l>
+            <l met="2 4 6 8" enjamb="4" cert="0.9982" rhyme="C">¡Xuntarnos!... nunca mais, pensó,</l>
             <l met="3 7" enjamb="4" cert="0.9965" rhyme="c">Que si ti estas ond’a Dios</l>
             <l met="1 3 4 7" enjamb="5" cert="0.9983" rhyme="a" metRg="1 3 7">Eu pensó d’ir xunt’o demo.»</l>
           </lg>
@@ -4718,7 +4718,7 @@
             <l met="3 5 7" enjamb="5" cert="0.9974" rhyme="-">¡Â terceira vez!... ¿abrides?</l>
             <l met="3 7" enjamb="4" cert="0.9938" rhyme="a">—Nin âs tres nin ôs trescentos,</l>
             <l met="3 4 7" enjamb="4" cert="0.9984" rhyme="-" metRg="3 7">A muller vaya onda o home,</l>
-            <l met="2 4 5 6 8" enjamb="3" cert="0.9985" rhyme="a" metRg="2 4 6 8">¡A l infierno, anda al infierno</l>
+            <l met="2 4 5 6 8" enjamb="3" cert="0.9985" rhyme="A" metRg="2 4 6 8">¡A l infierno, anda al infierno</l>
             <l met="2 4 7" enjamb="5" cert="0.9981" rhyme="-">Con él, por sempr’en jamás!</l>
             <l met="1 4 7" enjamb="5" cert="0.908" rhyme="a">—¡Poche! meu Santo San Pedro,</l>
             <l met="2 4 7" enjamb="4" cert="0.9981" rhyme="-">Que ben deixás conocer</l>
@@ -5653,7 +5653,7 @@
             <l met="1 2 4 6 9" enjamb="5" cert="0.9983" rhyme="A" metRg="2 4 6 9">¡Eu non coidara verte tan cedo!</l>
             <l met="2 4 7 9" enjamb="5" cert="0.9923" rhyme="-">Y as meigas todas contigo, Rosa,</l>
             <l met="2 4 6 9" enjamb="4" cert="0.9981" rhyme="A">Aló n’a vila seica andiveron,</l>
-            <l met="4 8" enjamb="4" cert="0.9926" rhyme="b">Que de difunto tès á colore</l>
+            <l met="4 8" enjamb="4" cert="0.9926" rhyme="B">Que de difunto tès á colore</l>
             <l met="2 4 8 9" enjamb="5" cert="0.9963" rhyme="A" metRg="2 4 9">Y á vista brava, y ó falar seco.</l>
           </lg>
           <lg type="romance_arte_maior" cert="0.9778">
@@ -5672,7 +5672,7 @@
             <l met="2 4 7 9" enjamb="4" cert="0.9982" rhyme="-">Bebemos xuntos, n’aquela fonte,</l>
             <l met="1 4 7 9" enjamb="4" cert="0.9978" rhyme="A">Xuntos pousamos n’aquel portelo,</l>
             <l met="1 4 6 9" enjamb="4" cert="0.9979" rhyme="C">Herba collemos xuntos n’o prado</l>
-            <l met="2 5 8" enjamb="3" cert="0.9965" rhyme="c">E íbamos xuntos tomá-l-o-fresco</l>
+            <l met="2 5 8" enjamb="3" cert="0.9965" rhyme="C">E íbamos xuntos tomá-l-o-fresco</l>
             <l met="2 4 6 9" enjamb="2" cert="0.9786" rhyme="-">N’o mes d’agosto dendes que á lua</l>
             <l met="1 3 9" enjamb="5" cert="0.9979" rhyme="A">Branca saia tras d’os outeiros.</l>
             <l met="1 4 9" enjamb="3" cert="0.9947" rhyme="-">Estas lembranzas me consumian,</l>
@@ -5799,7 +5799,7 @@
             <l met="1 2 7" enjamb="4" cert="0.9981" rhyme="a" metRg="2 7">Xa chegues á San Cidrán,</l>
             <l met="1 2 4 6 7" enjamb="3" cert="0.9958" rhyme="-" metRg="2 4 7">Xa, en fin, te perdas... ¿quén sabe</l>
             <l met="2 4 5 7" enjamb="5" cert="0.9983" rhyme="a" metRg="2 4 7">En donde? ¡qué mais me dá!</l>
-            <l met="3 4 8" enjamb="4" cert="0.998" rhyme="a" metRg="4 8">Que ojallá en tí me perderá</l>
+            <l met="3 4 8" enjamb="4" cert="0.998" rhyme="A" metRg="4 8">Que ojallá en tí me perderá</l>
             <l met="2 4 7" enjamb="4" cert="0.9809" rhyme="a">Prá nunca mais m’atopar..</l>
             <l met="1 2 3 4 6 7" enjamb="4" cert="0.9977" rhyme="-" metRg="2 4 7">Mais ti vas indo, vas indo,</l>
             <l met="1 5 7" enjamb="4" cert="0.9981" rhyme="a">Sempre para donde vas,</l>

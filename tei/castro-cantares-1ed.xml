@@ -811,7 +811,7 @@
           <l met="1 3 5 7" enjamb="4" cert="0.9982" rhyme="-">—Mais en tanto ti dormias</l>
           <l met="3 7" enjamb="4" cert="0.9983" rhyme="g">Contenteime con mirarte,</l>
           <l met="2 4 7" enjamb="4" cert="0.9977" rhyme="-">Qu' asi sorind' entre soños</l>
-          <l met="2 4 6 8" enjamb="4" cert="0.9983" rhyme="h">Coidaba qu' eras un anxel,</l>
+          <l met="2 4 6 8" enjamb="4" cert="0.9983" rhyme="H">Coidaba qu' eras un anxel,</l>
           <l met="2 4 7" enjamb="3" cert="0.9931" rhyme="-">E non con tanta pureza</l>
           <l met="2 3 5 7" enjamb="5" cert="0.9976" rhyme="g" metRg="2 5 7">O pé d' un anxel velase.</l>
         </lg>
@@ -994,7 +994,7 @@
             <l met="1 2 4 7" enjamb="3" cert="0.9953" rhyme="-" metRg="2 4 7">Mais frescas qu' un-ha leituga</l>
             <l met="1 4 7" enjamb="5" cert="0.9983" rhyme="g">Mais sabrosiñas que fresas.</l>
             <l met="1 3 7" enjamb="4" cert="0.9984" rhyme="-">Xa que fosen de Rianxo,</l>
-            <l met="2 8" enjamb="2" cert="0.9949" rhyme="g">Que fosen de Redondela,</l>
+            <l met="2 8" enjamb="2" cert="0.9949" rhyme="G">Que fosen de Redondela,</l>
             <l met="4 7" enjamb="2" cert="0.9954" rhyme="-">De Camariñas ou Laxe,</l>
             <l met="2 7" enjamb="4" cert="0.9655" rhyme="g">De Laxe ou de Pontareas,</l>
             <l met="1 3 7" enjamb="4" cert="0.9981" rhyme="-">Todas eran tan bonitas,</l>
@@ -2341,7 +2341,7 @@
           <l met="1 2 4 7" enjamb="4" cert="0.9975" rhyme="-" metRg="2 4 7">Tod' era sombras no ceo,</l>
           <l met="1 2 4 7" enjamb="4" cert="0.9917" rhyme="b" metRg="2 4 7">Tod' era loito na terra</l>
           <l met="3 7" enjamb="3" cert="0.998" rhyme="-">E parece qu' á compaña</l>
-          <l met="2 3 8" enjamb="3" cert="0.9978" rhyme="b" metRg="2 8">Bailab' antras as arboredas</l>
+          <l met="2 3 8" enjamb="3" cert="0.9978" rhyme="B" metRg="2 8">Bailab' antras as arboredas</l>
           <l met="3 7" enjamb="4" cert="0.997" rhyme="-">C' as chuchonas enemigas,</l>
           <l met="5 7" enjamb="5" cert="0.9983" rhyme="b">E c' as estricadas meigas.</l>
         </lg>
@@ -2417,7 +2417,7 @@
         </lg>
         <lg type="romancillo" cert="0.9749">
           <l met="1 4 7" enjamb="4" cert="0.8392" rhyme="k">Esto cantaron, —en tanto</l>
-          <l met="2 8" enjamb="3" cert="0.9972" rhyme="b">Có á Virxe desapareceran</l>
+          <l met="2 8" enjamb="3" cert="0.9972" rhyme="B">Có á Virxe desapareceran</l>
           <l met="4 7" enjamb="3" cert="0.9976" rhyme="k">Os anxeliños, deixando</l>
           <l met="4 5 7" enjamb="5" cert="0.9952" rhyme="b" metRg="4 7">En derredor noite espesa.</l>
           <l met="1 3 7" enjamb="3" cert="0.9982" rhyme="-">Xá se sinten as pasadas</l>
@@ -2887,7 +2887,7 @@
           <l met="1 2 7" enjamb="3" cert="0.978" rhyme="-" metRg="2 7">Mais teño por que me pase</l>
           <l met="2 4 7" enjamb="4" cert="0.9981" rhyme="a">Aquel sarrapio qu'escalda,</l>
           <l rend="em" met="1 2 4 7" enjamb="2" cert="0.5108" rhyme="-" metRg="2 4 7">Teño un-ha dama nos Portos</l>
-          <l rend="em" met="1 5 8" enjamb="4" cert="0.988" rhyme="a">Outra no Riveiro d' Avia,</l>
+          <l rend="em" met="1 5 8" enjamb="4" cert="0.988" rhyme="A">Outra no Riveiro d' Avia,</l>
           <l rend="em" met="3 5 7" enjamb="4" cert="0.9968" rhyme="-">Si á dos Portos é bonita</l>
           <l rend="em" met="4 7" enjamb="5" cert="0.9982" rhyme="a">A dó Riveiro lle gana.</l>
         </lg>
