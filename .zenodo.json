@@ -1,0 +1,65 @@
+{
+  "title": "Compel Corpus: Galician 19th-century Poetry from Public Sources",
+  "description": "<p>Galician 19th-century poetry from sources allowing redistribution, TEI-encoded at the COMPEL project, with automatic prosodic annotations: metrical scansion (Gama), enjambment (Genja), rhyme scheme and stanza types (Gators). The files follow the COMPEL TEI schema.</p>",
+  "creators": [
+    {
+      "name": "Ruiz Fabo, Pablo",
+      "affiliation": "CiTIUS, Universidade de Santiago de Compostela",
+      "orcid": "0000-0002-4349-4835"
+    },
+    {
+      "name": "Alonso Pérez, Anxo",
+      "affiliation": "CiTIUS, Universidade de Santiago de Compostela",
+      "orcid": "0009-0007-0143-2656"
+    },
+    {
+      "name": "Moreau, Pauline",
+      "affiliation": "Université de Strasbourg"
+    }
+  ],
+  "upload_type": "dataset",
+  "keywords": [
+    "Galician",
+    "poetry",
+    "19th century",
+    "TEI",
+    "meter",
+    "rhyme",
+    "stanza",
+    "enjambment"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24586448",
+      "relation": "references",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/compellit/gama",
+      "relation": "isCompiledBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/compellit/genja",
+      "relation": "isCompiledBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/compellit/gators",
+      "relation": "isCompiledBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1017/chr.2026.10050",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "glg",
+  "grants": [
+    {
+      "id": "10.13039/501100000780::101149659"
+    }
+  ]
+}
