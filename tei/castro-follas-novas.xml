@@ -62,29 +62,40 @@
         <p>In poem 13, "vó" was changed to "bó"; this is not in the errata but we followed the second edition instead of the 1st edition text.</p>
       </editorialDecl>
       <metDecl type="met">
-        <p>The metrical patterns were extracted automatically using our <ref target="https://github.com/compellit/gama-sym">GAMA</ref> tool.</p>
+        <p>The metrical patterns were extracted automatically using our
+          <ref target="https://github.com/compellit/gama">Gama</ref> tool
+          (<ref target="https://doi.org/10.5281/zenodo.24443052">doi:10.5281/zenodo.24443052</ref>).</p>
         <p><att>met</att> encodes the metrical pattern as a series of 1-indexed stressed
-          syllable positions, and the custom attribute <att>metRg</att> encodes
-          the series after removing antirhythmic stresses (<emph>acentos antirrítmicos</emph>). 
-        </p>
+          syllable positions. The custom attribute <att>metRg</att> encodes the closest
+          regular pattern in the inventory of <bibl>Jauralde Pou, P. (2020). Métrica
+          española. Cátedra.</bibl> It is omitted when that pattern is the same as
+          <att>met</att>, and its value is <val>-1</val> for lines over 11 syllables,
+          which the inventory doesn't cover.</p>
       </metDecl>
       <metDecl type="enjamb">
         <p>Identifies enjambment value for the line-pair starting where the label occurs.</p>
-        <p>The values of the <att>enjamb</att> atribute were extracted automatically with a
-          fine-tuned BERT model, following the approach in Haider et al. (forthcoming).</p>
+        <p>The values of the <att>enjamb</att> attribute were extracted automatically with our
+          <ref target="https://github.com/compellit/genja">Genja</ref> tool
+          (<ref target="https://doi.org/10.5281/zenodo.24686437">doi:10.5281/zenodo.24686437</ref>),
+          a fine-tuned BERT model (<ref target="https://huggingface.co/compellit/genja-bert-gl">genja-bert-gl</ref>),
+          following the approach in Haider et al. (2026,
+          <ref target="https://doi.org/10.1017/chr.2026.10050">doi:10.1017/chr.2026.10050</ref>).</p>
         <p>In type 1, the line boundary interrupts a word, in type 2
-        it interrupts a phrase. In type 3 it coincides with the end of a a phrase and in
+        it interrupts a phrase. In type 3 it coincides with the end of a phrase and in
         type 4 it coincides with the end of a clause. Type 5 is absence of enjambment.</p>
           <p>The <att>cert</att> in each <gi>l</gi> element stores the probability
           assigned by the classifier to the predicted <att>enjamb</att> label for the line pair.</p>
       </metDecl>
       <metDecl type="rhyme">
-        <p>Rhyme pairs were detected automatically with a yet unreleased tool developed in the project.</p>
+        <p>Rhyme pairs were detected automatically with our
+          <ref target="https://github.com/compellit/gators">Gators</ref> tool
+          (<ref target="https://doi.org/10.5281/zenodo.24443054">doi:10.5281/zenodo.24443054</ref>).</p>
         <p>A 5-line window is taken into account to assess rhyme candidates.</p>
         <p>Uppercase letters are used if the line is <emph>arte mayor</emph> (i.e. has at least 9 syllables)</p>
       </metDecl>
       <metDecl type="stanza">
-        <p>Stanza classification took place with a yet unreleased tool developed in the project.</p>
+        <p>Stanza classification was done automatically with our
+          <ref target="https://github.com/compellit/gators">Gators</ref> tool.</p>
         <p>For now, the type inventory can be seen in the Schematron rules in the project's <ref target="https://github.com/compellit/corpus-schema/blob/main/compel-schema.odd">TEI customization</ref></p>
       </metDecl>
     </encodingDesc>
